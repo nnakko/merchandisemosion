@@ -112,7 +112,7 @@
       </blockquote>
 
       <p class="text-sm sm:text-base text-ink-muted max-w-xl mx-auto leading-relaxed mb-10">
-        천연 모시의 섬세한 결, 단아한 전통 국화매듭, 부산의 정취를 담은 동백꽃 참과 은은한 황동 종의 울림을 한눈에 만나보세요.
+        천연 모시의 섬세한 결, 단아한 전통 국화매듭, 부산의 정취를 담은 동백꽃 참과 은은한 구리 종의 울림을 한눈에 만나보세요.
       </p>
 
       <!-- 상품설명 바로가기 메인 CTA 버튼 -->
@@ -173,7 +173,7 @@
               <span class="px-2.5 py-1 rounded-lg bg-hanji-soft">#천연모시</span>
               <span class="px-2.5 py-1 rounded-lg bg-hanji-soft">#전통국화매듭</span>
               <span class="px-2.5 py-1 rounded-lg bg-camellia-soft text-camellia">#부산동백꽃참</span>
-              <span class="px-2.5 py-1 rounded-lg bg-hanji-soft">#황동종</span>
+              <span class="px-2.5 py-1 rounded-lg bg-hanji-soft">#구리종</span>
             </div>
           </div>
         </div>
@@ -221,7 +221,7 @@
           <h3 class="font-serif text-base sm:text-lg font-semibold text-ink-dark">
             모시온 품목별 상세 비교표
           </h3>
-          <span class="text-xs text-ink-muted">※ 전 품목 동백꽃 참 · 황동 종 기본 포함</span>
+          <span class="text-xs text-ink-muted">※ 전 품목 동백꽃 참 · 구리 종 기본 포함 · 모시·매듭 색상 랜덤 발송</span>
         </div>
 
         <!-- 데스크톱/태블릿 가로형 표 -->
@@ -255,7 +255,7 @@
           註
         </span>
         <p class="text-xs sm:text-sm text-ink-muted leading-relaxed">
-          <strong class="font-semibold text-ink-dark">수작업 공예품 안내</strong> — 모든 모시온 풍경은 홍현정 한지공예연구소에서 손바느질과 전통 매듭으로 직접 제작되어, 작품마다 미세한 크기나 매듭 형태의 차이가 있을 수 있습니다.
+          <strong class="font-semibold text-ink-dark">수작업 공예품 안내</strong> — 모든 모시온 풍경은 홍현정 한지공예연구소에서 손바느질과 전통 매듭으로 직접 제작되어, 작품마다 미세한 크기나 매듭 형태의 차이가 있을 수 있습니다. 또한 <strong class="font-semibold text-camellia">모시와 매듭 색상은 랜덤으로 발송</strong>되며 색상은 선택하실 수 없습니다. 사진은 예시이며, 받으시는 작품의 색상은 사진과 다를 수 있습니다.
         </p>
       </div>
 
@@ -360,40 +360,40 @@
         tag: '단색 모시 · 1단',
         name: '모시온 1단 풍경',
         imageUrl: 'https://i.postimg.cc/nzbQCV1y/1danpung-gyeongdandog.jpg',
-        summary: '진분홍 천연 모시 1단 · 분홍 국화매듭 · 부산 동백꽃 참 & 황동 종',
-        material: '천연 모시, 전통 매듭실, 황동 종, 동백꽃 참 (100% 수작업)',
+        summary: '천연 모시 1단 · 전통 국화매듭 · 부산 동백꽃 참 & 구리 종 (모시·매듭 색상 랜덤)',
+        material: '천연 모시, 전통 매듭실, 구리 종, 동백꽃 참 (100% 수작업)',
         price: '30,000원',
-        detailDesc: '고운 결이 살아있는 진분홍빛 천연 모시 1단에 단아한 분홍 국화매듭을 엮고, 부산의 정취를 담은 동백꽃 참과 은은한 울림의 황동 종을 더한 대표 오브제입니다.'
+        detailDesc: '고운 결이 살아있는 천연 모시 1단에 단아한 전통 국화매듭을 엮고, 부산의 정취를 담은 동백꽃 참과 은은한 울림의 구리 종을 더한 대표 오브제입니다. 모시와 매듭 색상은 랜덤으로 발송되어, 사진과 다른 색상의 작품을 받으실 수 있습니다.'
       },
       {
         id: 'mosion-3',
         tag: '삼색 모시 · 3단',
         name: '모시온 3단 풍경',
         imageUrl: 'https://i.postimg.cc/3N34FLzT/3danpung-gyeongdandog.jpg',
-        summary: '연옥·다홍·연두 3색 천연 모시 3단 구성 · 살구 국화매듭 · 동백꽃 참 & 황동 종',
-        material: '천연 모시 3단 배색, 전통 매듭실, 황동 종, 동백꽃 참 (100% 수작업)',
-        price: '50,000원',
-        detailDesc: '연옥빛, 다홍빛, 연두빛 세 가지 천연 모시가 3단으로 층층이 어우러져 바람결에 더욱 우아한 율동감과 풍성한 한국의 선을 보여주는 작품입니다.'
+        summary: '천연 모시 3단 배색 구성 · 전통 국화매듭 · 동백꽃 참 & 구리 종 (모시·매듭 색상 랜덤)',
+        material: '천연 모시 3단 배색, 전통 매듭실, 구리 종, 동백꽃 참 (100% 수작업)',
+        price: '55,000원',
+        detailDesc: '서로 다른 빛깔의 천연 모시가 3단으로 층층이 어우러져 바람결에 더욱 우아한 율동감과 풍성한 한국의 선을 보여주는 작품입니다. 모시 배색과 매듭 색상은 랜덤으로 발송되어, 사진과 다른 색상의 작품을 받으실 수 있습니다.'
       },
       {
         id: 'mosion-saekdong-1',
         tag: '문양 색동 · 1단',
-        name: '모시온 색동 풍경 1단 (문양·노랑매듭)',
+        name: '모시온 색동 풍경 1단 (문양)',
         imageUrl: 'https://i.postimg.cc/BQMr3kDG/IMG-9175.jpg',
-        summary: '전통 길상 문양이 새겨진 굵은 색동 배색 · 화사한 노랑 국화매듭 · 동백꽃 참 & 황동 종',
-        material: '전통 문양 색동 원단, 노랑 매듭실, 황동 종, 동백꽃 참 (100% 수작업)',
+        summary: '전통 길상 문양이 새겨진 굵은 색동 배색 · 전통 국화매듭 · 동백꽃 참 & 구리 종 (모시·매듭 색상 랜덤)',
+        material: '전통 문양 색동 원단, 전통 매듭실, 구리 종, 동백꽃 참 (100% 수작업)',
         price: '32,000원',
-        detailDesc: '전통 길상 문양이 은은하게 새겨진 굵은 오방색 색동에 화사한 노랑 국화매듭과 동백꽃 참을 매치하여 복(福)과 생동감을 전하는 1단 풍경입니다.'
+        detailDesc: '전통 길상 문양이 은은하게 새겨진 굵은 색동에 전통 국화매듭과 동백꽃 참을 매치하여 복(福)과 생동감을 전하는 1단 풍경입니다. 모시와 매듭 색상은 랜덤으로 발송되어, 사진과 다른 색상의 작품을 받으실 수 있습니다.'
       },
       {
         id: 'mosion-saekdong-2',
         tag: '잔줄 색동 · 1단',
-        name: '모시온 색동 풍경 1단 (잔줄·남색매듭)',
+        name: '모시온 색동 풍경 1단 (잔줄)',
         imageUrl: 'https://i.postimg.cc/W3LKSvRV/IMG-9174.jpg',
-        summary: '경쾌한 잔줄무늬 색동 배색 · 단아한 남색 국화매듭 · 동백꽃 참 & 황동 종',
-        material: '잔줄 색동 원단, 남색 매듭실, 황동 종, 동백꽃 참 (100% 수작업)',
+        summary: '경쾌한 잔줄무늬 색동 배색 · 전통 국화매듭 · 동백꽃 참 & 구리 종 (모시·매듭 색상 랜덤)',
+        material: '잔줄 색동 원단, 전통 매듭실, 구리 종, 동백꽃 참 (100% 수작업)',
         price: '32,000원',
-        detailDesc: '경쾌하고 세련된 잔줄무늬 색동 배색에 차분하고 기품 있는 남색 국화매듭과 붉은 매듭 포인트를 더해 현대적인 공간에도 잘 어우러지는 작품입니다.'
+        detailDesc: '경쾌하고 세련된 잔줄무늬 색동 배색에 기품 있는 전통 국화매듭을 더해 현대적인 공간에도 잘 어우러지는 작품입니다. 모시와 매듭 색상은 랜덤으로 발송되어, 사진과 다른 색상의 작품을 받으실 수 있습니다.'
       }
     ];
 
